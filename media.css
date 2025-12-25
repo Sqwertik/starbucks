@@ -1,0 +1,528 @@
+@media (max-width: 1140px) {
+    .benefits__container::after {
+        left: 20px;
+    }
+
+    .welcome_img-wrapper {
+        padding: 0;
+    }
+
+    .events_inner-wrapper {
+        grid-template-columns: 1fr 1fr;
+        grid-template-areas: "price price" "free social" "kitchen choose";
+    }
+}
+
+@media (max-width: 1000px)  {
+    .footer_nav {
+        gap: 50px;
+    }
+
+    .welcome_img {
+        width: 280px;
+    }
+
+    .welcome .container {
+        flex-direction: column-reverse;
+        gap: 30px;
+    }
+
+    .welcome_img-wrapper::before {
+        height: 550px;
+        width: 550px;
+        position: absolute;
+        right: -150px;
+        bottom: -150px;
+    }
+
+    .history {
+        text-align: center;
+    }
+
+    .history .container {
+        flex-direction: column;
+        align-items: center;
+        gap: 60px;
+    }
+
+    .history_desc {
+        margin-bottom: 40px;
+    }
+
+    .history_img {
+        width: 450px;
+        height: 375px;
+        object-fit: cover;
+    }
+
+    .history_text::before {
+        right: -255px;
+    }
+
+    .text-row {
+        flex-direction: column;
+        gap: 30px;
+        text-align: center;
+    }
+
+    .text-row.text-row--reverse {
+        flex-direction: column;
+    }
+
+    .text-row_title::before {
+        right: auto;
+        left: 50px;
+    }
+}
+
+@media (max-width: 850px) {
+    .welcome_img {
+    animation: moveCup 1.5s infinite alternate ease-in-out;
+}
+
+    @keyframes moveCup {
+    0% {
+        transform: none;
+    }
+
+    100% {
+        transform: translateY(-20px);
+    }
+}
+
+    .contacts {
+        text-align: center;
+    }
+
+    .contacts .container {
+        flex-direction: column-reverse;
+        align-items: center;
+        gap: 50px;
+    }
+
+    .contacts_img {
+        width: 450px;
+        height: 450px;
+        object-fit: cover;
+    }
+
+    .contacts_img-inner-wrapper::after {
+        left: auto;
+        right: -170px;
+    }
+
+    .contacts__img-wrapper::after {
+        transform: rotate(33deg);
+        bottom: -220px;
+    }
+
+    .footer_row {
+        flex-wrap: wrap;
+        align-items: center;
+        row-gap: 40px;
+        margin-bottom: 40px;
+    }
+
+    .footer_nav {
+        width: 100%;
+        order: 1;
+        flex-wrap: wrap;
+        gap: 30px;
+    }
+
+    .footer_nav-col {
+
+        width: calc(50% - 15px);
+    }
+
+    .events_inner-wrapper::before {
+        content: none;
+    }
+}
+
+@media (max-width: 740px) {
+    body {
+        font-size: 14px;
+    }
+
+    .header {
+        padding: 35px 0;
+    }
+
+    .header-logo {
+        font-size: 22px;
+    }
+
+    .header .container {
+        gap: 20px;
+        justify-content: space-between;
+    }
+
+    .header_link + .header_link {
+        margin-left: 30px;
+    }
+
+    .welcome {
+        margin-top: 10px;
+    }
+
+    .welcome_img {
+        width: 250px;
+    }
+
+    .welcome_img-wrapper::before {
+        width: 420px;
+        height: 420px;
+        right: -100px;
+        bottom: -100px;
+    }
+
+    .welcome_img-wrapper::after {
+        right: 90px;
+        bottom: 80px;
+        width: 150px;
+    }
+
+    .title {
+        font-size: 48px;
+        max-width: 350px;
+    }
+
+    .welcome_title {
+        margin-bottom: 35px;
+    }
+
+    .welcome_title::before {
+        left: 140px;
+        top: 30px;
+        width: 80px;
+        height: 80px;
+        filter: blur(50px);
+    }
+
+    .welcome_text {
+        margin-bottom: 35px;
+    }
+
+    .welcome_btn-wrapper {
+        margin-bottom: 35px;
+    }
+
+    .btn {
+        font-size: 16px;
+        padding: 15px 50px;
+        border-radius: 55px;
+    }
+
+    .link {
+        font-size: 16px;
+        padding: 15px 35px;
+        border-radius: 55px;
+    }
+
+    .stats {
+        gap: 30px;
+    }
+
+    .stats_item {
+        max-width: 85px;
+    }
+
+    .stats_num {
+        font-size: 40px;
+    }
+
+    .benefits {
+        margin-top: 65px;
+    }
+
+    .benefits__container {
+        flex-direction: column;
+        align-items: center;
+        max-width: 220px;
+        border-radius: 25px;
+        padding: 20px;
+        gap: 25px;
+    }
+
+    .benefits_icon {
+        width: 85px;
+    }
+
+    .benefits_img-wrapper {
+        margin-bottom: 15px;
+    }
+
+    .benefits_img-wrapper::before {
+        width: 87px;
+        height: 87px;
+    }
+
+    .benefits_heart {
+        top: calc(50% + 3px);
+        left: calc(50% + 3px);
+    }
+
+    .benefits_rocket {
+        width: 125px;
+    }
+
+    .benefits_money {
+        width: 120px;
+    }
+
+    .benefits__container::after {
+        font-size: 20px;
+        width: 130px;
+        left: -5px;
+    }
+
+    .benefits_title {
+        font-size: 18px;
+        margin-bottom: 5px;
+    }   
+
+    .benefits_item {
+        max-width: 140px;
+    }
+
+    .benefits__container::before {
+        left: 95px;
+        top: -60px;
+        width: 100px;
+    }
+
+    .history {
+        margin-top: 100px;
+        padding-bottom: 0;
+    }
+
+    .history .container {
+        gap: 40px;
+    }
+
+    .history_title {
+        margin-bottom: 35px;
+    }
+
+    .history_desc {
+        margin-bottom: 35px;
+        max-width: 350px;
+    }
+
+    .history_img {
+        padding: 0 30px;
+    }
+
+    .history__img-wrapper::before {
+        width: calc(100% - 45px);
+        left: 10px;
+    }
+
+    .products {
+        margin-top: 40px;
+    }
+
+    .card {
+        width: 175px;
+        padding: 20px;
+        padding-top: 40px;
+    }
+
+    .products_cards {
+        gap: 25px 15px;
+
+    }
+
+    .card_img {
+        width: 115px;
+    }
+
+    .card_img-wrapper::before {
+        width: 120px;
+        height: 120px;
+    }
+
+    .card_title {
+        font-size: 22px;
+    }
+
+    .card_price {
+        font-size: 22px;
+    }
+
+    .card_btn {
+        font-size: 14px;
+        padding: 10px 0;
+    }
+
+    .card_row {
+        margin-bottom: 15px;
+    }
+
+    .events {
+        margin-top: 85px;
+    }
+
+    .event {
+        padding: 20px 5px;
+        text-align: center;
+    }
+
+    .event_title {
+        font-size: 18px;
+        max-width: 150px;
+        margin-bottom: 25px;
+        margin-left: auto;
+        margin-right: auto;
+
+    }
+
+    .event_btn {
+        font-size: 14px;
+        padding: 10px 30px;
+    }
+
+    .events_inner-wrapper {
+        grid-auto-rows: auto;
+        grid-template-columns: 1fr 1fr;
+        gap: 15px 25px;
+        grid-template-areas:
+        "price price"
+        "free social"
+        "kitchen kitchen";
+    }
+
+    .event-choose {
+        display: none;
+    }
+
+    .text-row_desc {
+        width: auto;
+        max-width: 450px;
+    }
+
+    .contacts {
+        padding-top: 90px;
+        padding-bottom: 40px;
+    }
+
+    .contacts_img {
+        width: 340px;
+        height: 240px;
+    }
+
+    .contacts_img-inner-wrapper::before {
+        bottom: -15px;
+    }
+
+    .contacts__img-wrapper::after {
+        bottom: -290px;
+        width: 630px;
+        height: 630px;
+        right: -75px;
+    }
+
+    .contacts_img-inner-wrapper::after {
+        width: 170px;
+        height: 170px;
+        font-size: 25px;
+        right: -100px;
+    }
+
+    .contacts_title {
+        margin-bottom: 40px;
+    }
+
+    .contacts_desc {
+        margin-bottom: 40px;
+    }
+
+    .contacts_phone {
+        font-size: 20px;
+        margin-bottom: 40px;
+        justify-content: center;
+    }
+
+    .contacts_phone::before {
+        width: 30px;
+        height: 30px;
+    }
+
+    .contacts_text {
+        width: auto;
+        max-width: 390px;
+    }
+
+    .contacts__img-wrapper::before {
+        left: auto;
+        right: -50px;
+        top: 50px;
+        filter: blur(60px);
+    }
+
+    .contacts_desc::before {
+        content: none;
+    }
+
+    .footer {
+        padding: 20px 0;
+    }
+
+    .logo {
+        font-size: 24px;
+    }
+
+    .footer_up-link {
+        width: 55px;
+        height: 55px;
+        border-radius: 18px;
+    }
+
+    .footer_arrow {
+        height: 27px;
+    }
+
+    .footer_phone {
+        font-size: 16px;
+    }
+
+    .history_text::before {
+        bottom: -340px;
+    }
+}
+
+
+@media (max-width: 450px) {
+    .history_text::before {
+        bottom: -300px;
+        right: -45px;
+        width: 550px;
+    }
+}
+
+@media (max-width: 395px) {
+    .card {
+        width: 165px;
+    }
+}
+
+@media (max-width: 375px) {
+    .card {
+        width: 230px;
+    }
+
+    .card_btn {
+        padding: 15px 0;
+    }
+
+    .card_row {
+        margin-bottom: 20px;
+    }
+}
+
+@media (max-width: 375px) {
+    .btn {
+        font-size: 13px;
+    }
+}
