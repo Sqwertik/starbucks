@@ -1,3 +1,19 @@
+@media (max-width: 1200px) {
+    .history__img-wrapper {
+        margin-left: 50px;
+    }
+
+    .products_title {
+        margin-left: 70px;
+    }
+
+    .contacts_img-inner-wrapper::before {
+        width: calc(100% - 20px);
+        top: 10px;
+        left: 10px;
+    }
+}
+
 @media (max-width: 1140px) {
     .benefits__container::after {
         left: 20px;
@@ -33,6 +49,10 @@
         position: absolute;
         right: -150px;
         bottom: -150px;
+    }
+
+    .benefits__container {
+        max-width: 94%;
     }
 
     .history {
@@ -72,6 +92,12 @@
     .text-row_title::before {
         right: auto;
         left: 50px;
+    }
+}
+
+@media (max-width: 900px) {
+    .contacts_text {
+        margin-left: 20px;
     }
 }
 
@@ -137,6 +163,14 @@
 
     .events_inner-wrapper::before {
         content: none;
+    }
+
+    .footer_row {
+        margin-left: 20px;
+    }
+
+    .footer_phone {
+        margin-left: 20px;
     }
 }
 
@@ -239,14 +273,14 @@
     .benefits__container {
         flex-direction: column;
         align-items: center;
-        max-width: 220px;
+        max-width: 280px;
         border-radius: 25px;
         padding: 20px;
-        gap: 25px;
+        gap: 35px;
     }
 
     .benefits_icon {
-        width: 85px;
+        width: 110px;
     }
 
     .benefits_img-wrapper {
@@ -254,8 +288,8 @@
     }
 
     .benefits_img-wrapper::before {
-        width: 87px;
-        height: 87px;
+        width: 115px;
+        height: 115px;
     }
 
     .benefits_heart {
@@ -264,11 +298,11 @@
     }
 
     .benefits_rocket {
-        width: 125px;
+        width: 155px;
     }
 
     .benefits_money {
-        width: 120px;
+        width: 150px;
     }
 
     .benefits__container::after {
@@ -278,9 +312,14 @@
     }
 
     .benefits_title {
-        font-size: 18px;
-        margin-bottom: 5px;
+        font-size: 30px;
+        margin-bottom: 20px;
+        margin-top: 20px;
     }   
+
+    .benefits_desc {
+        font-size: 16px;
+    }
 
     .benefits_item {
         max-width: 140px;
@@ -387,6 +426,7 @@
         grid-auto-rows: auto;
         grid-template-columns: 1fr 1fr;
         gap: 15px 25px;
+        margin: 55px 5px;
         grid-template-areas:
         "price price"
         "free social"
@@ -492,12 +532,59 @@
     }
 }
 
+@media (max-width: 650px) {
+    .welcome_desc {
+        margin-left: 20px;
+    }
+}
+
+@media (max-width: 550px) {
+    .benefits__container {
+            max-width: 250px;
+    }
+
+    .benefits_icon {
+        width: 100px;
+    }
+
+    .benefits_rocket {
+        width: 135px;
+    }
+
+    .benefits_money {
+        width: 130px;
+    }
+
+    .benefits_img-wrapper::before {
+        width: 105px;
+        height: 105px;
+    }
+
+    .benefits_title {
+        font-size: 25px;
+        margin-bottom: 10px;
+        margin-top: 10px;
+    }
+
+    .benefits_desc {
+        font-size: 14px;
+    }
+
+    .history .container {
+        gap: 60px;
+    }
+}
+
 
 @media (max-width: 450px) {
     .history_text::before {
         bottom: -300px;
         right: -45px;
         width: 550px;
+    }
+
+    .history__img-wrapper {
+        margin-left: 10px;
     }
 }
 
@@ -525,4 +612,77 @@
     .btn {
         font-size: 13px;
     }
+}
+
+@media (max-width: 350px) {
+    .header-logo {
+        font-size: 20px;
+    }
+
+    .header_link {
+        font-size: 12px;
+    }
+
+    .header_link + .header_link {
+        margin-left: 20px;
+    }
+
+    .welcome_img {
+        width: 170px;
+    }
+
+    .welcome_title {
+        font-size: 35px;
+    }
+
+    .welcome_text {
+        font-size: 12px;
+    }
+
+    .btn, .link {
+        font-size: 13px;
+        padding: 15px 32px;
+    }
+
+    .benefits__container {
+        max-width: 220px;
+    }
+
+    .card {
+        width: 200px;
+    }
+
+    .title {
+        font-size: 45px;
+    }
+
+    .event_title {
+        font-size: 14px;
+        max-width: 110px;
+    }
+
+    .contacts_phone {
+        margin-bottom: 20px;
+        font-size: 17px;
+    }
+
+    .contacts_phone::before {
+        width: 27px;
+        height: 27px;
+    }
+
+    .footer-logo {
+        font-size: 20px;
+    }
+
+    .footer_up-link {
+        width: 45px;
+        height: 45px;
+    }
+
+    .footer_arrow {
+        height: 24px;
+        border-radius: 10px;
+    }
+    
 }
